@@ -1,4 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img">
-<defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="421" y1="0" x2="925" y2="0"><stop offset="0" stop-color="#3ef0c8" stop-opacity=".8"/><stop offset="1" stop-color="#3ef0c8" stop-opacity="0"/></linearGradient></defs>
-<rect x=".5" y=".5" width="999" height="69" rx="12" fill="#0b1c20" stroke="#17343a"/><text x="24" y="50" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700" fill="none" stroke="#3ef0c8" stroke-opacity=".6" stroke-width="1.2">04</text><text x="96" y="35" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#e6fff9">FEATURED PROJECTS</text><text x="97" y="55" font-family="'Courier New',Consolas,monospace" font-size="10" letter-spacing="3" fill="#6f9f9a">BUILT &amp; DEPLOYED</text><line x1="421" y1="35" x2="925" y2="35" stroke="url(#l)"/><rect x="948" y="27" width="12" height="12" transform="rotate(45 954 33)" fill="none" stroke="#3ef0c8" stroke-width="1.5"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="04. FEATURED PROJECTS">
+<defs>
+  <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#071a22"/><stop offset="1" stop-color="#030a0e"/></linearGradient>
+  <linearGradient id="lnR" x1="0" x2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity=".75"/><stop offset=".6" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#00f5c4" stop-opacity="0"/></linearGradient>
+  <clipPath id="rc"><rect x="460" y="0" width="674" height="76"/></clipPath>
+</defs>
+<style>
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes sweep{0%{transform:translateX(-260px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(1460px);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-56}}
+@keyframes rise{from{transform:translateY(38px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes curtain{from{opacity:1}to{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes scanY{0%,100%{transform:translateY(0)}50%{transform:translateY(112px)}}
+@keyframes radar{0%{transform:scale(.6);opacity:.65}100%{transform:scale(1.55);opacity:0}}
+.tw{animation:tw 4.8s ease-in-out infinite}
+.fb{transform-box:fill-box;transform-origin:center}
+
+.hd{animation:fadeup .7s ease-out both}
+.rl{transform-box:fill-box;transform-origin:left center;animation:grow 1.0s ease-out .15s both}
+.swp{animation:sweep 7s ease-in-out infinite}
+.hx{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}
+</style>
+<rect x=".5" y=".5" width="1199" height="75" rx="12" fill="url(#hbg)" stroke="#143842"/>
+<rect x="0" y="14" width="4" height="48" rx="2" fill="#00f5c4"/>
+<g class="hd">
+  <text class="mono" x="26" y="57" font-size="44" font-weight="700" fill="none" stroke="#00f5c4" stroke-width="1.25" opacity=".92">04</text>
+  <text class="sans" x="98" y="38" font-size="25" font-weight="600" letter-spacing="5.5" fill="#e8fffa">FEATURED PROJECTS</text>
+  <text class="mono" x="99" y="60" font-size="10.5" letter-spacing="3.8" fill="#5f8f96">SHIPPED SYSTEMS &amp; REPOS</text>
+</g>
+<g class="rl"><rect x="460" y="37" width="674" height="1.4" fill="url(#lnR)"/></g>
+<g clip-path="url(#rc)"><rect class="swp" x="0" y="36.2" width="220" height="2.8" rx="1" fill="url(#shim)"/></g>
+<polygon class="hx" points="1162,25 1173,31.5 1173,44.5 1162,51 1151,44.5 1151,31.5" fill="#030a0e" stroke="#00f5c4" stroke-width="1.4"/>
+<circle cx="1162" cy="38" r="2.6" fill="#00f5c4"/>
 </svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 224" width="388" height="224" role="img" aria-label="DejaOps repository card">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a22"/><stop offset="1" stop-color="#030a0e"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#818cf8" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient>
+  <clipPath id="clip"><rect width="388" height="224" rx="14"/></clipPath>
+</defs>
+<style>
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes sweep{0%{transform:translateX(-260px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(1460px);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-56}}
+@keyframes rise{from{transform:translateY(38px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes curtain{from{opacity:1}to{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes scanY{0%,100%{transform:translateY(0)}50%{transform:translateY(112px)}}
+@keyframes radar{0%{transform:scale(.6);opacity:.65}100%{transform:scale(1.55);opacity:0}}
+.tw{animation:tw 4.8s ease-in-out infinite}
+.fb{transform-box:fill-box;transform-origin:center}
+
+.sh{animation:sweep 7s ease-in-out 1.8s infinite}
+.arrow{animation:nudge 1.8s ease-in-out infinite}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="388" height="224" fill="url(#cbg)"/>
+  <rect x="0" y="0" width="388" height="3" fill="#818cf8" opacity=".85"/>
+  <rect class="sh" x="0" y="0" width="120" height="2" fill="url(#shim)"/>
+  <polygon points="358,24 369,30 369,42 358,48 347,42 347,30" fill="#030a0e" stroke="#818cf8" stroke-opacity=".7" stroke-width="1.2"/>
+  <circle cx="358" cy="36" r="2.6" fill="#818cf8"/>
+
+  <text class="mono" x="24" y="40" font-size="11" font-weight="700" letter-spacing="2.8" fill="#818cf8">MODULE 02</text>
+  <text class="sans" x="24" y="80" font-size="22" font-weight="700" fill="#e8fffa" letter-spacing="-.3">DejaOps</text>
+  <text class="sans" x="24" y="108" font-size="13" fill="#9ec7c9">Developer operations &amp; workflow</text>
+  <text class="sans" x="24" y="128" font-size="13" fill="#5f8f96">project built in TypeScript.</text>
+
+  <rect x="24" y="148" width="98" height="22" rx="11" fill="#030a0e" stroke="#818cf8" stroke-opacity=".55"/><text class="mono" x="73.0" y="163" font-size="9.8" letter-spacing="1.2" text-anchor="middle" fill="#e8fffa">TYPESCRIPT</text><rect x="130.0" y="148" width="67" height="22" rx="11" fill="#030a0e" stroke="#00f5c4" stroke-opacity=".55"/><text class="mono" x="163.4" y="163" font-size="9.8" letter-spacing="1.2" text-anchor="middle" fill="#e8fffa">DEVOPS</text>
+
+  <line x1="24" y1="184" x2="364" y2="184" stroke="#143842"/>
+  <text class="mono" x="24" y="205" font-size="10.2" font-weight="700" letter-spacing="2.4" fill="#818cf8">VIEW REPO</text>
+  <g class="arrow"><path d="M340 201 H362 M355 195 L362 201 L355 207" fill="none" stroke="#818cf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<rect x=".5" y=".5" width="387" height="223" rx="14" fill="none" stroke="#143842"/>
+</svg>
