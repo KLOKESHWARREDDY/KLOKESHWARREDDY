@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/arise.gif" width="100%" alt="ARISE — Opening Animation" />
+
+<br/><br/>
+
 <img src="./assets/banner.svg" width="100%" alt="Solo Leveling System Banner — Karukonda Lokeshwar Reddy · Player Awakened" />
 
 <br/>
