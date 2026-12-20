@@ -29,7 +29,7 @@
 | ⚔️ | **Current Level** | B.Tech Student · Aspiring Software Developer |
 | 🚀 | **Mission** | Build real-world software and learn to secure it |
 | 🌐 | **Focus Areas** | Software Development · Cybersecurity · AI/ML |
-| 📚 | **Currently Learning** | DSA · Ethical Hacking · MERN Stack · Linux |
+| 📚 | **Currently Learning** | DSA · NETWORKING · MERN Stack · Linux |
 | 📍 | **Location** | Hyderabad, Telangana, India |
 | 🏏 | **Beyond Code** | Cricket · Content creation (`@KLRTechVerse`) |
 
