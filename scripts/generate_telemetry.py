@@ -19,19 +19,19 @@ USERNAME = os.environ.get("GH_USERNAME", "KLOKESHWARREDDY")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ASSETS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
 
-# Cyber-Obsidian language palette
+# Solo Leveling / Shadow Monarch language palette
 LANG_COLORS = {
-    "JavaScript": "#00f5c4",
-    "TypeScript": "#38bdf8",
-    "Python": "#818cf8",
-    "HTML": "#fbbf24",
-    "CSS": "#2dd4bf",
-    "Java": "#60a5fa",
-    "C": "#34d399",
-    "C++": "#a78bfa",
-    "Shell": "#5eead4",
-    "Dockerfile": "#0ea5e9",
-    "SQL": "#c084fc",
+    "JavaScript": "#00d4ff",
+    "TypeScript": "#9d4edd",
+    "Python": "#4361ee",
+    "HTML": "#f5b700",
+    "CSS": "#48bfe3",
+    "Java": "#7400b8",
+    "C": "#5e60ce",
+    "C++": "#c77dff",
+    "Shell": "#64dfdf",
+    "Dockerfile": "#4ea8de",
+    "SQL": "#ff2a6d",
 }
 
 EXCLUDE_LANGS = {"Jupyter Notebook", "Batchfile", "Makefile", "Procfile"}
@@ -163,14 +163,14 @@ def render_stats_card(data: dict) -> str:
     score = min(0.95, max(0.35, (contribs / 300.0) * 0.55 + (repos / 20.0) * 0.35 + (stars / 10.0) * 0.10))
     circ = 2 * math.pi * 34
     dashoffset = circ * (1 - score)
-    rank = "S" if contribs >= 400 else ("A+" if contribs >= 150 else ("A" if contribs >= 40 else "B+"))
+    rank = "S" if contribs >= 400 else ("A" if contribs >= 150 else ("B" if contribs >= 40 else ("C" if contribs >= 10 else "E")))
 
     return f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="KLR Telemetry: {repos} public repositories, {own} original projects, {stars} stars, {contribs} contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="Player Status: {repos} public repositories, {own} original projects, {stars} stars, {contribs} contributions">
 <defs>
-  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a22"/><stop offset="1" stop-color="#040e13"/></linearGradient>
-  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
-  <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f5c4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1133"/><stop offset="1" stop-color="#02030a"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00d4ff" stop-opacity="0"/><stop offset=".5" stop-color="#eef8ff"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#9d4edd"/></linearGradient>
   <clipPath id="clip"><rect width="380" height="195" rx="12"/></clipPath>
 </defs>
 <style>
@@ -180,51 +180,51 @@ def render_stats_card(data: dict) -> str:
   @keyframes pulse{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
   @keyframes spin{{to{{transform:rotate(360deg)}}}}
   .sh{{animation:sweep 6s ease-in-out infinite}}
-  .gp{{animation:pulse 3s ease-in-out infinite}}
-  .orb{{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}}
+  .gp{{animation:pulse 2.8s ease-in-out infinite}}
+  .orb{{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}}
 </style>
 <g clip-path="url(#clip)">
   <rect width="380" height="195" fill="url(#card)"/>
-  <rect class="sh" x="0" y="0" width="120" height="2" fill="url(#shim)"/>
-  <path d="M12 26 L12 12 L26 12" fill="none" stroke="#00f5c4" stroke-width="1.3" stroke-linecap="round"/>
-  <path d="M368 169 L368 183 L354 183" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+  <rect class="sh" x="0" y="0" width="120" height="2.2" fill="url(#shim)"/>
+  <path d="M12 26 L12 12 L26 12" fill="none" stroke="#00d4ff" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M368 169 L368 183 L354 183" fill="none" stroke="#9d4edd" stroke-width="1.4" stroke-linecap="round"/>
 
-  <text class="mono" x="24" y="34" font-size="11.5" font-weight="700" letter-spacing="2.8" fill="#00f5c4">KLR TELEMETRY</text>
-  <line x1="24" y1="45" x2="242" y2="45" stroke="#143842"/>
+  <text class="mono" x="24" y="34" font-size="11.5" font-weight="700" letter-spacing="2.8" fill="#00d4ff">PLAYER STATUS</text>
+  <line x1="24" y1="45" x2="242" y2="45" stroke="#1c2d6e"/>
 
   <g font-size="12.5">
-    <rect x="27" y="66" width="6" height="6" rx="1.5" fill="#00f5c4"/>
-    <text class="sans" x="42" y="73" fill="#9ec7c9">Public Repositories</text>
-    <text class="mono" x="238" y="73" font-weight="700" text-anchor="end" fill="#e8fffa">{repos}</text>
+    <polygon points="30,66 34,70 30,74 26,70" fill="#00d4ff"/>
+    <text class="sans" x="42" y="73" fill="#a9c8f5">Public Gates (Repos)</text>
+    <text class="mono" x="238" y="73" font-weight="700" text-anchor="end" fill="#eef8ff">{repos}</text>
 
-    <rect x="27" y="93" width="6" height="6" rx="1.5" fill="#38bdf8"/>
-    <text class="sans" x="42" y="100" fill="#9ec7c9">Original Projects</text>
-    <text class="mono" x="238" y="100" font-weight="700" text-anchor="end" fill="#e8fffa">{own}</text>
+    <polygon points="30,93 34,97 30,101 26,97" fill="#4361ee"/>
+    <text class="sans" x="42" y="100" fill="#a9c8f5">Original Projects</text>
+    <text class="mono" x="238" y="100" font-weight="700" text-anchor="end" fill="#eef8ff">{own}</text>
 
-    <rect x="27" y="120" width="6" height="6" rx="1.5" fill="#818cf8"/>
-    <text class="sans" x="42" y="127" fill="#9ec7c9">Stars Earned</text>
-    <text class="mono" x="238" y="127" font-weight="700" text-anchor="end" fill="#e8fffa">{stars}</text>
+    <polygon points="30,120 34,124 30,128 26,124" fill="#9d4edd"/>
+    <text class="sans" x="42" y="127" fill="#a9c8f5">Stars Earned</text>
+    <text class="mono" x="238" y="127" font-weight="700" text-anchor="end" fill="#eef8ff">{stars}</text>
 
-    <rect x="27" y="147" width="6" height="6" rx="1.5" fill="#00f5c4"/>
-    <text class="sans" x="42" y="154" fill="#9ec7c9">Recent Activity</text>
-    <text class="mono" x="238" y="154" font-weight="700" text-anchor="end" fill="#e8fffa">{contribs}</text>
+    <polygon points="30,147 34,151 30,155 26,151" fill="#00d4ff"/>
+    <text class="sans" x="42" y="154" fill="#a9c8f5">Mana Activity</text>
+    <text class="mono" x="238" y="154" font-weight="700" text-anchor="end" fill="#eef8ff">{contribs}</text>
 
-    <rect x="27" y="173" width="6" height="6" rx="1.5" fill="#fbbf24"/>
-    <text class="sans" x="42" y="180" fill="#9ec7c9">Active Since</text>
-    <text class="mono" x="238" y="180" font-weight="700" text-anchor="end" fill="#00f5c4">{since}</text>
+    <polygon points="30,173 34,177 30,181 26,177" fill="#f5b700"/>
+    <text class="sans" x="42" y="180" fill="#a9c8f5">Awakened</text>
+    <text class="mono" x="238" y="180" font-weight="700" text-anchor="end" fill="#00d4ff">{since}</text>
   </g>
 
-  <line x1="258" y1="30" x2="258" y2="176" stroke="#143842"/>
+  <line x1="258" y1="30" x2="258" y2="176" stroke="#1c2d6e"/>
   <g transform="translate(318,102)">
-    <circle class="orb" r="41" fill="none" stroke="#38bdf8" stroke-opacity=".45" stroke-width="1" stroke-dasharray="4 6"/>
-    <circle r="34" fill="#040e13" stroke="#11313a" stroke-width="5"/>
+    <circle class="orb" r="41" fill="none" stroke="#9d4edd" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle r="34" fill="#02030a" stroke="#152254" stroke-width="5"/>
     <circle r="34" fill="none" stroke="url(#ringGrad)" stroke-width="5" stroke-linecap="round"
             stroke-dasharray="{circ:.1f}" stroke-dashoffset="{dashoffset:.1f}" transform="rotate(-90)" class="gp"/>
-    <text class="sans" x="0" y="9" font-size="24" font-weight="700" text-anchor="middle" fill="#e8fffa">{rank}</text>
-    <text class="mono" x="0" y="58" font-size="9" letter-spacing="2.2" text-anchor="middle" fill="#5f8f96">SEC TIER</text>
+    <text class="sans" x="0" y="9" font-size="26" font-weight="800" text-anchor="middle" fill="#eef8ff">{rank}</text>
+    <text class="mono" x="0" y="58" font-size="9" letter-spacing="2.2" text-anchor="middle" fill="#9d4edd">RANK</text>
   </g>
 </g>
-<rect x=".5" y=".5" width="379" height="194" rx="12" fill="none" stroke="#143842"/>
+<rect x=".5" y=".5" width="379" height="194" rx="12" fill="none" stroke="#1c2d6e"/>
 </svg>
 '''
 
@@ -245,7 +245,7 @@ def render_langs_card(data: dict) -> str:
     for i, (lang, val) in enumerate(sorted_langs):
         pct = val / total
         w = (bar_x + bar_w - cur_x) if i == len(sorted_langs) - 1 else max(4.0, bar_w * pct)
-        color = LANG_COLORS.get(lang, "#38bdf8")
+        color = LANG_COLORS.get(lang, "#00d4ff")
         segments.append(f'<rect x="{cur_x:.1f}" y="{bar_y}" width="{w:.1f}" height="{bar_h}" fill="{color}"/>')
         cur_x += w
 
@@ -256,11 +256,11 @@ def render_langs_card(data: dict) -> str:
         row = i // 2
         lx = 24 + col * 174
         ly = 96 + row * 31
-        color = LANG_COLORS.get(lang, "#38bdf8")
+        color = LANG_COLORS.get(lang, "#00d4ff")
         legend.append(
             f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}"/>'
-            f'<text class="sans" x="{lx + 17}" y="{ly}" font-size="12.5" fill="#e8fffa">{lang}</text>'
-            f'<text class="mono" x="{lx + 158}" y="{ly}" font-size="11.5" font-weight="700" text-anchor="end" fill="#9ec7c9">{pct:.1f}%</text>'
+            f'<text class="sans" x="{lx + 17}" y="{ly}" font-size="12.5" fill="#eef8ff">{lang}</text>'
+            f'<text class="mono" x="{lx + 158}" y="{ly}" font-size="11.5" font-weight="700" text-anchor="end" fill="#a9c8f5">{pct:.1f}%</text>'
         )
 
     top_summary = ", ".join(f"{l} {(v/total)*100:.1f}%" for l, v in sorted_langs[:3])
@@ -268,8 +268,8 @@ def render_langs_card(data: dict) -> str:
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="Top Languages: {top_summary}">
 <defs>
-  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a22"/><stop offset="1" stop-color="#040e13"/></linearGradient>
-  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1133"/><stop offset="1" stop-color="#02030a"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00d4ff" stop-opacity="0"/><stop offset=".5" stop-color="#eef8ff"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient>
   <clipPath id="clip"><rect width="380" height="195" rx="12"/></clipPath>
   <clipPath id="barclip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/></clipPath>
 </defs>
@@ -281,24 +281,24 @@ def render_langs_card(data: dict) -> str:
 </style>
 <g clip-path="url(#clip)">
   <rect width="380" height="195" fill="url(#card)"/>
-  <rect class="sh" x="0" y="0" width="120" height="2" fill="url(#shim)"/>
-  <path d="M12 26 L12 12 L26 12" fill="none" stroke="#00f5c4" stroke-width="1.3" stroke-linecap="round"/>
-  <path d="M368 169 L368 183 L354 183" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+  <rect class="sh" x="0" y="0" width="120" height="2.2" fill="url(#shim)"/>
+  <path d="M12 26 L12 12 L26 12" fill="none" stroke="#00d4ff" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M368 169 L368 183 L354 183" fill="none" stroke="#9d4edd" stroke-width="1.4" stroke-linecap="round"/>
 
-  <text class="mono" x="24" y="34" font-size="11.5" font-weight="700" letter-spacing="2.8" fill="#00f5c4">TOP LANGUAGES</text>
-  <text class="mono" x="356" y="34" font-size="9.5" letter-spacing="1.5" text-anchor="end" fill="#5f8f96">SOURCE CODE</text>
+  <text class="mono" x="24" y="34" font-size="11.5" font-weight="700" letter-spacing="2.8" fill="#00d4ff">SKILL LANGUAGES</text>
+  <text class="mono" x="356" y="34" font-size="9.5" letter-spacing="1.5" text-anchor="end" fill="#5e75ad">SOURCE CODE</text>
 
   <g clip-path="url(#barclip)">
-    <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="#0f2d36"/>
+    <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="#141e4a"/>
     {''.join(segments)}
   </g>
 
   {''.join(legend)}
 
-  <line x1="24" y1="174" x2="356" y2="174" stroke="#143842" stroke-opacity=".7"/>
-  <text class="mono" x="190" y="187" font-size="9" letter-spacing="2" text-anchor="middle" fill="#5f8f96">AUTO-SYNCED FROM GITHUB REPOS</text>
+  <line x1="24" y1="174" x2="356" y2="174" stroke="#1c2d6e" stroke-opacity=".7"/>
+  <text class="mono" x="190" y="187" font-size="9" letter-spacing="2" text-anchor="middle" fill="#5e75ad">AUTO-SYNCED FROM GITHUB REPOS</text>
 </g>
-<rect x=".5" y=".5" width="379" height="194" rx="12" fill="none" stroke="#143842"/>
+<rect x=".5" y=".5" width="379" height="194" rx="12" fill="none" stroke="#1c2d6e"/>
 </svg>
 '''
 
@@ -342,37 +342,37 @@ def render_activity_graph(data: dict) -> str:
         val = int(y_max * step / 4)
         gy = pad_t + plot_h - (plot_h * step / 4)
         grid_svg.append(
-            f'<line x1="{pad_l}" y1="{gy:.1f}" x2="{w - pad_r}" y2="{gy:.1f}" stroke="#12313b" stroke-dasharray="4 6"/>'
-            f'<text class="mono" x="{pad_l - 14}" y="{gy + 4:.1f}" font-size="10.5" text-anchor="end" fill="#5f8f96">{val}</text>'
+            f'<line x1="{pad_l}" y1="{gy:.1f}" x2="{w - pad_r}" y2="{gy:.1f}" stroke="#172459" stroke-dasharray="4 6"/>'
+            f'<text class="mono" x="{pad_l - 14}" y="{gy + 4:.1f}" font-size="10.5" text-anchor="end" fill="#5e75ad">{val}</text>'
         )
 
     x_labels = []
     for i in range(0, n, 5):
         x, _, d_str, _ = pts[i]
         short = d_str[5:]
-        x_labels.append(f'<text class="mono" x="{x:.1f}" y="{h - 24}" font-size="10" text-anchor="middle" fill="#5f8f96">{short}</text>')
+        x_labels.append(f'<text class="mono" x="{x:.1f}" y="{h - 24}" font-size="10" text-anchor="middle" fill="#5e75ad">{short}</text>')
     if (n - 1) % 5 != 0:
         x, _, d_str, _ = pts[-1]
-        x_labels.append(f'<text class="mono" x="{x:.1f}" y="{h - 24}" font-size="10" text-anchor="middle" fill="#00f5c4">{d_str[5:]}</text>')
+        x_labels.append(f'<text class="mono" x="{x:.1f}" y="{h - 24}" font-size="10" text-anchor="middle" fill="#00d4ff">{d_str[5:]}</text>')
 
     nodes_svg = []
     for x, y, _, c in pts:
         if c > 0:
             r = 4.8 if c == peak_c and peak_c > 0 else 3.4
-            fill = "#e8fffa" if c == peak_c and peak_c > 0 else "#00f5c4"
-            nodes_svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="#040e13" stroke-width="1.6"/>')
+            fill = "#eef8ff" if c == peak_c and peak_c > 0 else "#00d4ff"
+            nodes_svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="#02030a" stroke-width="1.6"/>')
         else:
-            nodes_svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="#1b434e"/>')
+            nodes_svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="#203070"/>')
 
     updated = datetime.datetime.now(datetime.timezone.utc).strftime("%b %d, %Y")
 
     return f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Contribution Activity over the last 30 days: {total_30d} events across {active_days} active days, peak {peak_c}">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Activity Log over the last 30 days: {total_30d} events across {active_days} active days, peak {peak_c}">
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#040d12"/><stop offset="1" stop-color="#081f27"/></linearGradient>
-  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity=".32"/><stop offset=".6" stop-color="#38bdf8" stop-opacity=".10"/><stop offset="1" stop-color="#040d12" stop-opacity="0"/></linearGradient>
-  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818cf8"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#00f5c4"/></linearGradient>
-  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00f5c4" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#02030a"/><stop offset="1" stop-color="#110929"/></linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d4ff" stop-opacity=".34"/><stop offset=".6" stop-color="#9d4edd" stop-opacity=".14"/><stop offset="1" stop-color="#02030a" stop-opacity="0"/></linearGradient>
+  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9d4edd"/><stop offset=".5" stop-color="#4361ee"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#00d4ff" stop-opacity="0"/><stop offset=".5" stop-color="#eef8ff"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient>
   <clipPath id="clip"><rect width="{w}" height="{h}" rx="16"/></clipPath>
 </defs>
 <style>
@@ -385,22 +385,22 @@ def render_activity_graph(data: dict) -> str:
   <rect width="{w}" height="{h}" fill="url(#sky)"/>
   <rect class="sh" x="0" y="0" width="220" height="2.4" fill="url(#shim)"/>
 
-  <path d="M16 38 L16 16 L38 16" fill="none" stroke="#00f5c4" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M1184 38 L1184 16 L1162 16" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M16 272 L16 294 L38 294" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M1184 272 L1184 294 L1162 294" fill="none" stroke="#00f5c4" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M16 38 L16 16 L38 16" fill="none" stroke="#00d4ff" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M1184 38 L1184 16 L1162 16" fill="none" stroke="#9d4edd" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M16 272 L16 294 L38 294" fill="none" stroke="#9d4edd" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M1184 272 L1184 294 L1162 294" fill="none" stroke="#00d4ff" stroke-width="1.6" stroke-linecap="round"/>
 
-  <text class="mono" x="34" y="42" font-size="12" font-weight="700" letter-spacing="3.2" fill="#00f5c4">30-DAY SIGNAL WAVE</text>
-  <text class="mono" x="268" y="42" font-size="10.5" letter-spacing="2" fill="#5f8f96">SYNCED {updated.upper()}</text>
+  <text class="mono" x="34" y="42" font-size="12" font-weight="700" letter-spacing="3.2" fill="#00d4ff">30-DAY MANA WAVE</text>
+  <text class="mono" x="252" y="42" font-size="10.5" letter-spacing="2" fill="#5e75ad">SYNCED {updated.upper()}</text>
 
-  <rect x="752" y="24" width="134" height="26" rx="13" fill="#040d12" fill-opacity=".85" stroke="#143842"/>
-  <text class="mono" x="819" y="41" font-size="10.5" text-anchor="middle" fill="#e8fffa">30D: <tspan fill="#00f5c4" font-weight="700">{total_30d}</tspan></text>
+  <rect x="752" y="24" width="134" height="26" rx="4" fill="#02030a" fill-opacity=".85" stroke="#1c2d6e"/>
+  <text class="mono" x="819" y="41" font-size="10.5" text-anchor="middle" fill="#eef8ff">30D: <tspan fill="#00d4ff" font-weight="700">{total_30d}</tspan></text>
 
-  <rect x="896" y="24" width="134" height="26" rx="13" fill="#040d12" fill-opacity=".85" stroke="#143842"/>
-  <text class="mono" x="963" y="41" font-size="10.5" text-anchor="middle" fill="#e8fffa">PEAK: <tspan fill="#38bdf8" font-weight="700">{peak_c}/DAY</tspan></text>
+  <rect x="896" y="24" width="134" height="26" rx="4" fill="#02030a" fill-opacity=".85" stroke="#1c2d6e"/>
+  <text class="mono" x="963" y="41" font-size="10.5" text-anchor="middle" fill="#eef8ff">PEAK: <tspan fill="#9d4edd" font-weight="700">{peak_c}/DAY</tspan></text>
 
-  <rect x="1040" y="24" width="124" height="26" rx="13" fill="#040d12" fill-opacity=".85" stroke="#143842"/>
-  <text class="mono" x="1102" y="41" font-size="10.5" text-anchor="middle" fill="#e8fffa">ACTIVE: <tspan fill="#818cf8" font-weight="700">{active_days}D</tspan></text>
+  <rect x="1040" y="24" width="124" height="26" rx="4" fill="#02030a" fill-opacity=".85" stroke="#1c2d6e"/>
+  <text class="mono" x="1102" y="41" font-size="10.5" text-anchor="middle" fill="#eef8ff">ACTIVE: <tspan fill="#f5b700" font-weight="700">{active_days}D</tspan></text>
 
   {''.join(grid_svg)}
   <path d="{area_d}" fill="url(#areaGrad)"/>
@@ -408,7 +408,7 @@ def render_activity_graph(data: dict) -> str:
   {''.join(nodes_svg)}
   {''.join(x_labels)}
 </g>
-<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="16" fill="none" stroke="#143842"/>
+<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="16" fill="none" stroke="#1c2d6e"/>
 </svg>
 '''
 

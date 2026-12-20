@@ -1,53 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="05. LEARNING ROADMAP">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="05. LEVELING ROADMAP">
 <defs>
-  <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#071a22"/><stop offset="1" stop-color="#030a0e"/></linearGradient>
-  <linearGradient id="lnR" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".75"/><stop offset=".6" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
-  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#e8fffa"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
-  <clipPath id="rc"><rect x="460" y="0" width="674" height="76"/></clipPath>
+  <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1133"/><stop offset="1" stop-color="#02030a"/></linearGradient>
+  <linearGradient id="lnR" x1="0" x2="1"><stop offset="0" stop-color="#9d4edd" stop-opacity=".85"/><stop offset=".6" stop-color="#9d4edd" stop-opacity=".4"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient>
+  <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#9d4edd" stop-opacity="0"/><stop offset=".5" stop-color="#eef8ff"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient>
+  <clipPath id="rc"><rect x="470" y="0" width="656" height="76"/></clipPath>
 </defs>
 <style>
 .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace}
 .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
-@keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
 @keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
-@keyframes sweep{0%{transform:translateX(-260px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(1460px);opacity:0}}
+@keyframes slideLeft{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:translateX(0)}}
+@keyframes sysOpen{0%{opacity:0;transform:scaleY(.03)}35%{opacity:1;transform:scaleY(.03)}100%{opacity:1;transform:scaleY(1)}}
+@keyframes sweep{0%{transform:translateX(-280px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(1480px);opacity:0}}
+@keyframes bgScan{0%{transform:translateX(-300px)}100%{transform:translateX(1500px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes spinRev{to{transform:rotate(-360deg)}}
-@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-56}}
-@keyframes rise{from{transform:translateY(38px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}
 @keyframes curtain{from{opacity:1}to{opacity:0}}
-@keyframes draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
-@keyframes scanY{0%,100%{transform:translateY(0)}50%{transform:translateY(112px)}}
-@keyframes radar{0%{transform:scale(.6);opacity:.65}100%{transform:scale(1.55);opacity:0}}
-@keyframes slideLeft{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:translateX(0)}}
+@keyframes draw{from{stroke-dashoffset:70}to{stroke-dashoffset:0}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+@keyframes scanY{0%,100%{transform:translateY(0)}50%{transform:translateY(110px)}}
+@keyframes radar{0%{transform:scale(.62);opacity:.72}100%{transform:scale(1.52);opacity:0}}
+@keyframes ember{0%{transform:translateY(0) translateX(0);opacity:0}15%{opacity:.95}85%{opacity:.55}100%{transform:translateY(-220px) translateX(18px);opacity:0}}
+@keyframes fogDrift{0%,100%{transform:translateX(-55px)}50%{transform:translateX(55px)}}
+@keyframes fogDriftR{0%,100%{transform:translateX(55px)}50%{transform:translateX(-55px)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes cardWave{0%,100%{transform:translateY(0)}12%{transform:translateY(-7px)}28%{transform:translateY(0)}}
-@keyframes borderGlow{0%,100%{opacity:.15}12%{opacity:1}28%{opacity:.15}}
+@keyframes borderGlow{0%,100%{opacity:.12}12%{opacity:1}28%{opacity:.12}}
+@keyframes beamSlide{0%{transform:translateX(-140px);opacity:0}15%{opacity:.95}85%{opacity:.95}100%{transform:translateX(360px);opacity:0}}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-1220px)}}
-@keyframes beamSlide{0%{transform:translateX(-140px);opacity:0}15%{opacity:.85}85%{opacity:.85}100%{transform:translateX(340px);opacity:0}}
-@keyframes bgScan{0%{transform:translateX(-300px)}100%{transform:translateX(1500px)}}
-.tw{animation:tw 4.8s ease-in-out infinite}
+.tw{animation:tw 4.4s ease-in-out infinite}
 .fb{transform-box:fill-box;transform-origin:center}
 
-.hd{animation:fadeup .7s ease-out both}
-.rl{transform-box:fill-box;transform-origin:left center;animation:grow 1.0s ease-out .15s both}
-.swp{animation:sweep 7s ease-in-out infinite}
-.hx{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}
+.hd{animation:slideLeft .65s ease-out both}
+.rl{transform-box:fill-box;transform-origin:left center;animation:grow .95s ease-out .15s both}
+.swp{animation:sweep 6.5s ease-in-out infinite}
+.rn{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
 </style>
-<rect x=".5" y=".5" width="1199" height="75" rx="12" fill="url(#hbg)" stroke="#143842"/>
-<rect x="0" y="14" width="4" height="48" rx="2" fill="#38bdf8"/>
+<rect x=".5" y=".5" width="1199" height="75" rx="10" fill="url(#hbg)" stroke="#1c2d6e"/>
+<rect x="0" y="10" width="4.5" height="56" rx="2" fill="#9d4edd"/>
 <g class="hd">
-  <text class="mono" x="26" y="57" font-size="44" font-weight="700" fill="none" stroke="#38bdf8" stroke-width="1.25" opacity=".92">05</text>
-  <text class="sans" x="98" y="38" font-size="25" font-weight="600" letter-spacing="5.5" fill="#e8fffa">LEARNING ROADMAP</text>
-  <text class="mono" x="99" y="60" font-size="10.5" letter-spacing="3.8" fill="#5f8f96">2026 TO 2029 TRAJECTORY</text>
+  <text class="mono" x="24" y="56" font-size="42" font-weight="700" fill="none" stroke="#9d4edd" stroke-width="1.35" opacity=".95">05</text>
+  <text class="sans" x="98" y="38" font-size="25" font-weight="700" letter-spacing="5.2" fill="#eef8ff">LEVELING ROADMAP</text>
+  <text class="mono" x="99" y="60" font-size="10.5" letter-spacing="3.6" fill="#5e75ad">2026 TO 2029 QUEST LINE</text>
 </g>
-<g class="rl"><rect x="460" y="37" width="674" height="1.4" fill="url(#lnR)"/></g>
-<g clip-path="url(#rc)"><rect class="swp" x="0" y="36.2" width="220" height="2.8" rx="1" fill="url(#shim)"/></g>
-<polygon class="hx" points="1162,25 1173,31.5 1173,44.5 1162,51 1151,44.5 1151,31.5" fill="#030a0e" stroke="#38bdf8" stroke-width="1.4"/>
-<circle cx="1162" cy="38" r="2.6" fill="#38bdf8"/>
+<g class="rl"><rect x="470" y="37" width="656" height="1.5" fill="url(#lnR)"/></g>
+<g clip-path="url(#rc)"><rect class="swp" x="0" y="36.2" width="220" height="3" rx="1" fill="url(#shim)"/></g>
+<g transform="translate(1160,38)">
+  <polygon class="rn" points="0,-16 16,0 0,16 -16,0" fill="none" stroke="#9d4edd" stroke-width="1.3" stroke-opacity=".85"/>
+  <circle r="4" fill="#9d4edd" style="animation:pulse 2.2s ease-in-out infinite"/>
+</g>
 </svg>

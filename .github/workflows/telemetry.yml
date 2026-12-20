@@ -1,4 +1,4 @@
-name: Update Cyber Telemetry Cards
+name: Update Solo Leveling Status Cards
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate KLR Cyber telemetry SVGs
+      - name: Generate Solo Leveling status SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: KLOKESHWARREDDY
@@ -32,6 +32,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats-card.svg assets/langs-card.svg assets/activity-graph.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(telemetry): refresh Cyber-Obsidian dashboard SVGs"
+            git commit -m "chore(telemetry): refresh Solo Leveling status SVGs"
             git push
           fi
