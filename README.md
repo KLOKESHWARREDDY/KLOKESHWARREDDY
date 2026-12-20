@@ -1,292 +1,148 @@
 <!-- ============================================================
-     GITHUB PROFILE README (v3, cyber-themed) — K. LOKESHWAR REDDY
-     Save as README.md in a PUBLIC repo named exactly: KLOKESHWARREDDY
-     Look for "✏️" comments to update content easily.
+     GITHUB PROFILE README (v4, custom graphics) — K. LOKESHWAR REDDY
+     SETUP: put this file AND the "assets" folder in a PUBLIC repo
+     named exactly: KLOKESHWARREDDY   (branch: main)
+     ✏️ comments show what you can edit later.
      ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:00D4FF,100:0f2027&height=240&section=header&text=Lokeshwar%20Reddy&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%3C%20Software%20Developer%20%2F%20Cybersecurity%20Explorer%20%2F%3E&descSize=20&descAlignY=60&descColor=ffffff" width="100%" alt="header" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/banner.svg" width="100%" alt="Karukonda Lokeshwar Reddy · Cybersecurity · Software Development" />
 
-<!-- ✏️ Typing banner: edit lines= (use + for spaces, ; between lines) -->
-<a href="https://github.com/KLOKESHWARREDDY">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00FF9C&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+Lokeshwar+Reddy;Building+real-world+software+%F0%9F%92%BB;Exploring+Cybersecurity+%26+Ethical+Hacking+%F0%9F%9B%A1%EF%B8%8F;Open+to+internships+%26+open-source+%F0%9F%9A%80;Debugging+is+half+the+fun+%F0%9F%90%9B" alt="Typing SVG" />
-</a>
+<!-- ✏️ Typing intro: edit lines= (use + for spaces, ; between lines) -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=3EF0C8&center=true&vCenter=true&width=850&lines=Building+Real-World+Software+Instead+of+Watching+Tutorials;Python+%7C+Java+%7C+Node.js+%7C+MongoDB;Learning+Ethical+Hacking+%26+Cybersecurity;Exploring+AI%2FML+%26+Generative+AI;Debugging+is+half+the+fun" alt="Typing intro" />
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/📍_Hyderabad,_India-0f2027?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎓_B.Tech_CSE-203a43?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🟢_Open_to_Internships-00C853?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🏏_Cricket_Fan-1565C0?style=for-the-badge" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=KLOKESHWARREDDY&label=Profile+Views&color=00FF9C&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/KLOKESHWARREDDY?tab=followers"><img src="https://img.shields.io/github/followers/KLOKESHWARREDDY?style=for-the-badge&logo=github&color=181717" alt="Followers" /></a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/karukonda-lokeshwar-reddy-6a4b72337"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:lokesh1.kk2007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.youtube.com/@KLRTechVerse"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://www.instagram.com/klr_tech_cyber"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<img src="https://komarev.com/ghpvc/?username=KLOKESHWARREDDY&color=3ef0c8&style=flat-square&labelColor=07161a&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/KLOKESHWARREDDY?style=flat-square&color=3ef0c8&labelColor=07161a" alt="Followers" />
+<img src="https://img.shields.io/badge/OPEN_TO-INTERNSHIPS-3ef0c8?style=flat-square&labelColor=07161a" alt="Open to internships" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-01-profile.svg" width="100%" alt="01 Profile" />
 
-## 👨‍💻 About Me
+| Attribute | Details |
+| :-- | :-- |
+| 👤 **Name** | **Karukonda Lokeshwar Reddy** |
+| 🎓 **Education** | B.Tech CSE · Sphoorthy Engineering College · *Expected 2029* |
+| 🏫 **Diploma** | Computer Science & Engineering · RJS Polytechnic · *2026* |
+| ⚔️ **Current Level** | B.Tech Student · Aspiring Software Developer |
+| 🚀 **Mission** | Build real-world software and learn to secure it |
+| 🌐 **Focus Areas** | Software Development • Cybersecurity • AI/ML |
+| 📚 **Learning** | DSA • Ethical Hacking • MERN Stack • Linux |
+| 📍 **Location** | Hyderabad, Telangana, India |
+| 🏏 **Beyond Code** | Cricket • Content creation |
 
-```bash
-lokeshwar@github:~$ cat about.txt
+> *"Build it so it works. Learn how it breaks. Then make it secure."*
 
-  Name       : Karukonda Lokeshwar Reddy
-  Role       : Aspiring Software Developer | Cybersecurity Explorer
-  Location   : Hyderabad, Telangana, India 🇮🇳
-  Studying   : B.Tech CSE @ Sphoorthy Engineering College
-  Building   : AI-powered applications & full-stack projects
-  Looking for: Internships • Hackathons • Open-source collaborations
-  Fun fact   : I enjoy debugging as much as building something new 🐛
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-02-arsenal.svg" width="100%" alt="02 Tech Arsenal" />
 
-lokeshwar@github:~$ _
-```
+### Languages
+<img src="https://skillicons.dev/icons?i=py,java,c,js" alt="Languages" />
 
-I'm a Computer Science and Engineering student passionate about **Software Development**, **Cybersecurity**, **Artificial Intelligence**, and **Machine Learning**. I love building real-world projects, solving problems through code, and exploring emerging technologies, often with the help of AI tools.
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react" alt="Frontend" />
 
-🎯 **My goal:** to grow into a skilled **Software Engineer** and **Cybersecurity Professional**, and to create technology that makes a meaningful impact.
+### Backend
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Backend" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+### Databases
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases" />
 
-### 🎓 Journey
+### Tools & DevOps
+<img src="https://skillicons.dev/icons?i=git,github,docker,nginx,postman,vscode,linux" alt="Tools" />
 
-| Year | Milestone |
-|:-:|:--|
-| **2026** | 🏫 Diploma in CSE completed, *RJS Polytechnic* |
-| **2026** | 🎓 B.Tech in CSE begins, *Sphoorthy Engineering College* |
-| **2029** | 🚀 B.Tech graduation *(expected)* |
-
-</td>
-    <td width="50%" valign="top">
-
-### 🔭 Right Now
-
-- 💻 Building full-stack and AI-powered projects
-- 🛡️ Learning cybersecurity & ethical hacking
-- 🧮 Improving Data Structures & Algorithms
-- 🏁 Joining hackathons & team projects
-- 🌍 Seeking open-source contributions
-
-</td>
-  </tr>
-</table>
-
-### 💡 Interests
-
-![Software Development](https://img.shields.io/badge/Software_Development-0A66C2?style=flat-square)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B71C1C?style=flat-square)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-1B5E20?style=flat-square)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-6A1B9A?style=flat-square)
-![ML](https://img.shields.io/badge/Machine_Learning-E65100?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
-![Web Dev](https://img.shields.io/badge/Web_Development-00838F?style=flat-square)
-![DSA](https://img.shields.io/badge/DSA-455A64?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open_Source-2E7D32?style=flat-square)
-![Hackathons](https://img.shields.io/badge/Hackathons-F9A825?style=flat-square&logoColor=black)
-![Cricket](https://img.shields.io/badge/Cricket_🏏-1565C0?style=flat-square)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| Category | Technologies |
-|:--|:--|
-| **💻 Languages** | <img src="https://skillicons.dev/icons?i=py,java,c,js,mysql" alt="languages" /><br/><sub>Python • Java • C • JavaScript (Beginner) • SQL</sub> |
-| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react" alt="frontend" /><br/><sub>HTML • CSS • Tailwind • Bootstrap • React (Exploring)</sub> |
-| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="backend" /><br/><sub>Node.js • Express.js • Flask (Exploring)</sub> |
-| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="databases" /><br/><sub>MongoDB • MySQL • Basic SQL</sub> |
-| **🧰 Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,postman,vscode,linux" alt="tools" /><br/><sub>Git • GitHub • Docker • Nginx • Postman • VS Code • Linux</sub> |
-
-</div>
-
-### 🛡️ Cybersecurity Toolkit *(Beginner / Learning)*
-
-<div align="center">
-
+### Cybersecurity Toolkit *(Beginner / Learning)*
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 
-**Focus areas:** `Networking Fundamentals` • `Linux Commands` • `Ethical Hacking (Learning)`
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-03-progression.svg" width="100%" alt="03 Skill Progression" />
 
-</div>
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/progression.svg" width="100%" alt="Skill progression. Foundation: Python, Java, C, SQL, HTML and CSS, Git. Building: JavaScript, Node.js, Express, MongoDB, React, Docker. Exploring: Linux, Nmap, Wireshark, Burp Suite, Flask, DSA, AI/ML. Ahead: ethical hacking, certifications, cloud, hackathons, open source, internships." />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-04-projects.svg" width="100%" alt="04 Featured Projects" />
 
-## 🚀 Featured Projects
-
-<!-- ✏️ To add more projects later, copy the whole block between "PROJECT START" and "PROJECT END". -->
-
-<!-- ===== PROJECT START ===== -->
-### 🎟️ EventSphere — Full-Stack Event Management System
-
-> A full-stack event platform that takes events from sign-up to check-in to reporting, with AI built in.
-
-<div align="center">
+<!-- ✏️ To add more projects later, copy the <a> block below and paste it under the existing one.
+     Idea: ai-handwritten-notes-generator (TypeScript, MIT License). -->
 
 <a href="https://github.com/KLOKESHWARREDDY/PROJECT">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=KLOKESHWARREDDY&repo=PROJECT&theme=tokyonight&hide_border=true" alt="EventSphere repo card" />
+  <img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/proj-eventsphere.svg" width="100%" alt="EventSphere: full-stack event management system. Click to open the repository." />
 </a>
 
+<div align="center">
+
+<a href="https://eventsphere.embarko.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-3ef0c8?style=for-the-badge&labelColor=07161a&logoColor=3ef0c8" alt="Live demo" /></a>
+<a href="https://github.com/KLOKESHWARREDDY/PROJECT"><img src="https://img.shields.io/badge/💻_SOURCE_CODE-3ef0c8?style=for-the-badge&labelColor=07161a" alt="Source code" /></a>
+
 </div>
 
-**✨ Key Features**
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-05-roadmap.svg" width="100%" alt="05 Learning Roadmap" />
 
-| | Feature | Details |
-|:-:|:--|:--|
-| 🔐 | **Secure Authentication** | Google OAuth and JWT-based login |
-| 📱 | **QR Check-ins** | QR code generation and scanning for event entry |
-| 📄 | **Report Exports** | Download event data as PDF and Excel |
-| 🤖 | **GenAI Integration** | Powered by Google Gemini |
-| 🐳 | **Production Deployment** | Containerized with Docker, served through Nginx |
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/roadmap.svg" width="100%" alt="Learning roadmap. 2026 done: diploma in CSE and EventSphere. Now: DSA, cybersecurity, MERN stack. Next: certifications, hackathons, open source. 2029: B.Tech graduation." />
 
-**🧱 How it fits together**
-
-```mermaid
-flowchart LR
-    U([👤 User]) --> N[Nginx]
-    N --> A[Node.js / Express API]
-    A --> D[(MongoDB)]
-    A --> G[Google OAuth + JWT]
-    A --> AI[Gemini GenAI]
-    A --> R[PDF & Excel Reports]
-    A --> Q[QR Generate / Scan]
-```
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_GenAI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://eventsphere.embarko.app/"><img src="https://img.shields.io/badge/🌐_Live_Demo-00C853?style=for-the-badge" /></a>
-<a href="https://github.com/KLOKESHWARREDDY/PROJECT"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github" /></a>
-<!-- ===== PROJECT END ===== -->
-
-<!-- ✏️ Next project idea: ai-handwritten-notes-generator (TypeScript, MIT License, turns PDFs and study
-     material into handwritten-style notes). Add its description, tech stack and links in a new block. -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
-
-## 📊 GitHub Analytics
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-06-dashboard.svg" width="100%" alt="06 Engineering Dashboard" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KLOKESHWARREDDY&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KLOKESHWARREDDY&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KLOKESHWARREDDY&show_icons=true&hide_stars=true&count_private=true&include_all_commits=true&custom_title=Lokeshwar%27s%20Stats&bg_color=0b1c20&title_color=3ef0c8&text_color=e6fff9&icon_color=38bdf8&border_color=17343a" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KLOKESHWARREDDY&layout=compact&custom_title=Top%20Languages&bg_color=0b1c20&title_color=3ef0c8&text_color=e6fff9&border_color=17343a" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=KLOKESHWARREDDY&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=KLOKESHWARREDDY&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="Trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KLOKESHWARREDDY&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+<img src="https://streak-stats.demolab.com/?user=KLOKESHWARREDDY&background=0b1c20&border=17343a&stroke=17343a&ring=3ef0c8&fire=3ef0c8&currStreakNum=e6fff9&sideNums=e6fff9&currStreakLabel=3ef0c8&sideLabels=6f9f9a&dates=6f9f9a" alt="GitHub streak" />
 
 </div>
 
-> 💡 Stats fill in as your public activity grows, so they may look sparse at first. Keep committing! 🌱
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-07-achievements.svg" width="100%" alt="07 Achievements" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
-
-## 📚 Currently Learning
-
-<div align="center">
-
-| 🛡️ Cybersecurity | 💻 Software Development |
-|:--|:--|
-| Ethical hacking | Python, Java, C, JavaScript |
-| Linux & networking fundamentals | Building real-world projects |
-| Kali Linux, Nmap, Wireshark, Burp Suite | Full-stack development (MERN path) |
-
-</div>
-
-## 🏆 Achievements & Certifications
-
-- 🏁 Participated in **hackathons** and collaborative team projects
-- 🚀 Built innovative projects like **EventSphere** and AI-powered applications
-- 🎓 Completed **Diploma in Computer Science and Engineering (CSE)**
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/achievements.svg" width="100%" alt="Achievements. Hackathons: participated. EventSphere: deployed. Diploma CSE: completed. Certifications: in progress." />
 
 <details>
-<summary><b>📜 Certifications: in progress (click to expand)</b></summary>
+<summary><b>🗝️ Certifications: in progress (click to expand)</b></summary>
 
 <br/>
 
-I'm currently exploring professional certifications in:
+I'm exploring professional certifications in **Software Development**, **Cybersecurity**, **Cloud Computing**, and **AI/ML**.
 
-`Software Development` • `Cybersecurity` • `Cloud Computing` • `AI/ML`
-
-<!-- ✏️ Add real certifications here as you earn them, for example:
-- 📜 Certification Name — Issuer (Year) -->
+<!-- ✏️ Add real certifications here as you earn them, grouped like this:
+**Cybersecurity:** Certificate Name · Certificate Name
+**Programming:** Certificate Name -->
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-08-activity.svg" width="100%" alt="08 Contribution Activity" />
 
-## 🤝 Open to Collaborate On
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KLOKESHWARREDDY&bg_color=07161a&color=3ef0c8&line=38bdf8&point=e6fff9&area=true&area_color=38bdf8&title_color=3ef0c8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-09-objectives.svg" width="100%" alt="09 Current Objectives" />
 
-![Open Source](https://img.shields.io/badge/🌍_Open_Source-2E7D32?style=for-the-badge)
-![Freelance](https://img.shields.io/badge/💼_Freelance-0A66C2?style=for-the-badge)
-![Research](https://img.shields.io/badge/🔬_Research-6A1B9A?style=for-the-badge)
-![Startups](https://img.shields.io/badge/💡_Startup_Ideas-F9A825?style=for-the-badge&logoColor=black)
-![Software](https://img.shields.io/badge/💻_Software_Projects-00838F?style=for-the-badge)
-![Cyber](https://img.shields.io/badge/🔐_Cybersecurity-B71C1C?style=for-the-badge)
-![AIML](https://img.shields.io/badge/🤖_AI/ML_Apps-E65100?style=for-the-badge)
-![Hackathons](https://img.shields.io/badge/🏁_Hackathons-455A64?style=for-the-badge)
+| 🎯 Strengthen DSA | 🎯 Learn Ethical Hacking |
+| :-- | :-- |
+| 🎯 Build Full-Stack Projects | 🎯 Master the MERN Stack |
+| 🎯 Earn Security Certifications | 🎯 Join Hackathons |
+| 🎯 Contribute to Open Source | 🎯 Land an Internship |
 
-*I enjoy learning, sharing knowledge, and building real-world solutions with passionate developers.*
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-10-beyond.svg" width="100%" alt="10 Beyond Coding" />
 
-</div>
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/beyond.svg" width="100%" alt="Beyond coding: cricket, content creation, hackathons, AI tools, debugging." />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:00D4FF&height=3" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/hdr-11-connect.svg" width="100%" alt="11 Connect" />
 
-## 📫 Let's Connect
-
-<!-- ✏️ Add Portfolio, Resume, or Twitter/X badges here later, for example:
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="YOUR_RESUME_DRIVE_LINK"><img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
-<a href="YOUR_X_URL"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a> -->
+<!-- ✏️ Add Portfolio, Resume or X later, for example:
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-3ef0c8?style=for-the-badge&logo=googlechrome&logoColor=07161a" /></a>
+<a href="YOUR_RESUME_DRIVE_LINK"><img src="https://img.shields.io/badge/Resume-3ef0c8?style=for-the-badge&logo=googledrive&logoColor=07161a" /></a> -->
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/karukonda-lokeshwar-reddy-6a4b72337"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:lokesh1.kk2007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/KLOKESHWARREDDY"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.youtube.com/@KLRTechVerse"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://www.instagram.com/klr_tech_cyber"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/KLOKESHWARREDDY"><img src="https://img.shields.io/badge/GitHub-KLOKESHWARREDDY-3ef0c8?style=for-the-badge&logo=github&logoColor=07161a" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/karukonda-lokeshwar-reddy-6a4b72337"><img src="https://img.shields.io/badge/LinkedIn-Lokeshwar_Reddy-e6fff9?style=for-the-badge&logo=linkedin&logoColor=07161a" alt="LinkedIn" /></a>
+<a href="mailto:lokesh1.kk2007@gmail.com"><img src="https://img.shields.io/badge/Email-lokesh1.kk2007@gmail.com-3ef0c8?style=for-the-badge&logo=gmail&logoColor=07161a" alt="Email" /></a>
+<a href="https://www.youtube.com/@KLRTechVerse"><img src="https://img.shields.io/badge/YouTube-KLR_TechVerse-e6fff9?style=for-the-badge&logo=youtube&logoColor=07161a" alt="YouTube" /></a>
+<a href="https://www.instagram.com/klr_tech_cyber"><img src="https://img.shields.io/badge/Instagram-klr__tech__cyber-3ef0c8?style=for-the-badge&logo=instagram&logoColor=07161a" alt="Instagram" /></a>
 
 <br/><br/>
 
-**📧 lokesh1.kk2007@gmail.com**
-
-<br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-
-<br/>
-
-⭐ *If you like my work, consider starring my repositories!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:00D4FF,100:00FF9C&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/footer.svg" width="100%" alt="Secure the code. Ship the idea." />
 
 </div>
