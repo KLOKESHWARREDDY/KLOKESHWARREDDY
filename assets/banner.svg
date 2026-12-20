@@ -55,12 +55,12 @@
 .rad{transform-box:fill-box;transform-origin:center;animation:radar 3.6s ease-out infinite}
 .rule{stroke-dasharray:70;animation:draw .75s ease-out 4.65s both}
 .t0{animation:fadeup .55s ease-out 4.5s both}
-.t1{animation:slideLeft .65s cubic-bezier(.2,.7,.2,1) 4.75s both}
-.t2{animation:slideLeft .75s cubic-bezier(.2,.7,.2,1) 5.0s both}
-.t3{animation:slideLeft .7s cubic-bezier(.2,.7,.2,1) 5.3s both}
-.t4{animation:slideLeft .7s cubic-bezier(.2,.7,.2,1) 5.58s both}
-.t5{animation:fadeup .7s ease-out 5.82s both}
-.t6{animation:fadeup .7s ease-out 5.95s both}
+.t1{animation:fadein .2s ease-out 4.7s both}
+.t2{animation:fadein .2s ease-out 5.0s both}
+.t3{animation:fadein .2s ease-out 6.25s both}
+.t4{animation:fadein .2s ease-out 7.15s both}
+.t5{animation:fadeup .65s ease-out 8.75s both}
+.t6{animation:fadeup .65s ease-out 8.95s both}
 .cur{animation:blink 1.0s step-end infinite}
 .sh{animation:sweep 6.5s ease-in-out infinite}
 .bgScan{animation:bgScan 8s linear infinite}
@@ -71,10 +71,16 @@
 @keyframes frShow{0%{opacity:1}2.35%{opacity:0}100%{opacity:0}}
 @keyframes frLast{to{opacity:1}}
 @keyframes introOut{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}100%{opacity:0;visibility:hidden}}
+@keyframes chOn{to{fill-opacity:1}}
+@keyframes curSlide1{0%{opacity:1;transform:translateX(0)}94%{opacity:1;transform:translateX(556px)}100%{opacity:0;transform:translateX(556px)}}
+@keyframes curSlide2{0%{opacity:1;transform:translateX(0)}94%{opacity:1;transform:translateX(592px)}100%{opacity:0;transform:translateX(592px)}}
 .introStage{animation:introOut .6s ease-out 3.95s forwards}
 .f0{opacity:1;animation:frHide .12s step-end .083s forwards}
 .fi{opacity:0}
 .fl{opacity:0;animation:frLast .08s step-start 3.917s forwards}
+.ch{fill-opacity:0;animation:chOn .01s step-start forwards}
+.curMove1{opacity:0;animation:curSlide1 1.2s linear 5.05s forwards}
+.curMove2{opacity:0;animation:curSlide2 1.65s linear 7.20s forwards}
 </style>
 <g clip-path="url(#clip)">
   <rect width="1200" height="420" fill="url(#bg)"/>
@@ -142,25 +148,25 @@
   </g>
 
   <!-- Flowing Energy Rail Bottom -->
-  <path class="bus" d="M26 356 H320 L344 334 H740 L764 356 H1174" fill="none" stroke="url(#sysGrad)" stroke-width="1.6" stroke-dasharray="12 16"/>
+  <path class="bus" d="M26 364 H320 L344 352 H740 L764 364 H1174" fill="none" stroke="url(#sysGrad)" stroke-width="1.6" stroke-dasharray="12 16"/>
 
   <!-- Hero Typography -->
   <g class="t1">
     <line class="rule" x1="76" y1="108" x2="126" y2="108" stroke="#00d4ff" stroke-width="2"/>
-    <text class="mono" x="140" y="112" font-size="12" font-weight="700" letter-spacing="4.2" fill="#00d4ff">[ PLAYER ] AWAKENED DEVELOPER</text>
+    <text class="mono" x="140" y="112" xml:space="preserve" font-size="12" font-weight="700" letter-spacing="4.2" fill="#00d4ff"><tspan class="ch" style="animation-delay:4.750s">[</tspan><tspan class="ch" style="animation-delay:4.774s"> </tspan><tspan class="ch" style="animation-delay:4.798s">P</tspan><tspan class="ch" style="animation-delay:4.822s">L</tspan><tspan class="ch" style="animation-delay:4.846s">A</tspan><tspan class="ch" style="animation-delay:4.870s">Y</tspan><tspan class="ch" style="animation-delay:4.894s">E</tspan><tspan class="ch" style="animation-delay:4.918s">R</tspan><tspan class="ch" style="animation-delay:4.942s"> </tspan><tspan class="ch" style="animation-delay:4.966s">]</tspan><tspan class="ch" style="animation-delay:4.990s"> </tspan><tspan class="ch" style="animation-delay:5.014s">A</tspan><tspan class="ch" style="animation-delay:5.038s">W</tspan><tspan class="ch" style="animation-delay:5.062s">A</tspan><tspan class="ch" style="animation-delay:5.086s">K</tspan><tspan class="ch" style="animation-delay:5.110s">E</tspan><tspan class="ch" style="animation-delay:5.134s">N</tspan><tspan class="ch" style="animation-delay:5.158s">E</tspan><tspan class="ch" style="animation-delay:5.182s">D</tspan><tspan class="ch" style="animation-delay:5.206s"> </tspan><tspan class="ch" style="animation-delay:5.230s">D</tspan><tspan class="ch" style="animation-delay:5.254s">E</tspan><tspan class="ch" style="animation-delay:5.278s">V</tspan><tspan class="ch" style="animation-delay:5.302s">E</tspan><tspan class="ch" style="animation-delay:5.326s">L</tspan><tspan class="ch" style="animation-delay:5.350s">O</tspan><tspan class="ch" style="animation-delay:5.374s">P</tspan><tspan class="ch" style="animation-delay:5.398s">E</tspan><tspan class="ch" style="animation-delay:5.422s">R</tspan></text>
   </g>
 
   <g class="t2" filter="url(#glow)">
-    <text class="sans" x="72" y="182" font-size="70" letter-spacing="-2" fill="#eef8ff"><tspan font-weight="800">Lokeshwar</tspan><tspan font-weight="300" fill="#00d4ff"> Reddy</tspan></text>
+    <text class="sans" x="72" y="182" xml:space="preserve" font-size="70" letter-spacing="-2" fill="#eef8ff"><tspan class="ch" font-weight="800" style="animation-delay:5.050s">L</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.125s">o</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.200s">k</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.275s">e</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.350s">s</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.425s">h</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.500s">w</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.575s">a</tspan><tspan class="ch" font-weight="800" style="animation-delay:5.650s">r</tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:5.725s"> </tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:5.800s">R</tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:5.875s">e</tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:5.950s">d</tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:6.025s">d</tspan><tspan class="ch" font-weight="300" fill="#00d4ff" style="animation-delay:6.100s">y</tspan></text><rect class="curMove1" x="72" y="126" width="4" height="60" rx="1.5" fill="#00d4ff"/>
   </g>
 
   <g class="t3">
     <polygon points="82,208 89,215 82,222 75,215" fill="#9d4edd"/>
-    <text class="mono" x="102" y="221" font-size="16.5" font-weight="700" letter-spacing="5.5" fill="#9d4edd">KARUKONDA LOKESHWAR REDDY</text>
+    <text class="mono" x="102" y="221" xml:space="preserve" font-size="16.5" font-weight="700" letter-spacing="5.5" fill="#9d4edd"><tspan class="ch" style="animation-delay:6.300s">K</tspan><tspan class="ch" style="animation-delay:6.332s">A</tspan><tspan class="ch" style="animation-delay:6.364s">R</tspan><tspan class="ch" style="animation-delay:6.396s">U</tspan><tspan class="ch" style="animation-delay:6.428s">K</tspan><tspan class="ch" style="animation-delay:6.460s">O</tspan><tspan class="ch" style="animation-delay:6.492s">N</tspan><tspan class="ch" style="animation-delay:6.524s">D</tspan><tspan class="ch" style="animation-delay:6.556s">A</tspan><tspan class="ch" style="animation-delay:6.588s"> </tspan><tspan class="ch" style="animation-delay:6.620s">L</tspan><tspan class="ch" style="animation-delay:6.652s">O</tspan><tspan class="ch" style="animation-delay:6.684s">K</tspan><tspan class="ch" style="animation-delay:6.716s">E</tspan><tspan class="ch" style="animation-delay:6.748s">S</tspan><tspan class="ch" style="animation-delay:6.780s">H</tspan><tspan class="ch" style="animation-delay:6.812s">W</tspan><tspan class="ch" style="animation-delay:6.844s">A</tspan><tspan class="ch" style="animation-delay:6.876s">R</tspan><tspan class="ch" style="animation-delay:6.908s"> </tspan><tspan class="ch" style="animation-delay:6.940s">R</tspan><tspan class="ch" style="animation-delay:6.972s">E</tspan><tspan class="ch" style="animation-delay:7.004s">D</tspan><tspan class="ch" style="animation-delay:7.036s">D</tspan><tspan class="ch" style="animation-delay:7.068s">Y</tspan></text>
   </g>
 
   <g class="t4">
-    <text class="sans" x="76" y="253" font-size="15.5" letter-spacing=".3" fill="#a9c8f5">Computer Science Engineering Student · Software Developer · Cybersecurity Explorer</text>
+    <text class="sans" x="76" y="253" xml:space="preserve" font-size="15.5" letter-spacing=".3" fill="#a9c8f5"><tspan class="ch" style="animation-delay:7.200s">C</tspan><tspan class="ch" style="animation-delay:7.220s">o</tspan><tspan class="ch" style="animation-delay:7.240s">m</tspan><tspan class="ch" style="animation-delay:7.260s">p</tspan><tspan class="ch" style="animation-delay:7.280s">u</tspan><tspan class="ch" style="animation-delay:7.300s">t</tspan><tspan class="ch" style="animation-delay:7.320s">e</tspan><tspan class="ch" style="animation-delay:7.340s">r</tspan><tspan class="ch" style="animation-delay:7.360s"> </tspan><tspan class="ch" style="animation-delay:7.380s">S</tspan><tspan class="ch" style="animation-delay:7.400s">c</tspan><tspan class="ch" style="animation-delay:7.420s">i</tspan><tspan class="ch" style="animation-delay:7.440s">e</tspan><tspan class="ch" style="animation-delay:7.460s">n</tspan><tspan class="ch" style="animation-delay:7.480s">c</tspan><tspan class="ch" style="animation-delay:7.500s">e</tspan><tspan class="ch" style="animation-delay:7.520s"> </tspan><tspan class="ch" style="animation-delay:7.540s">E</tspan><tspan class="ch" style="animation-delay:7.560s">n</tspan><tspan class="ch" style="animation-delay:7.580s">g</tspan><tspan class="ch" style="animation-delay:7.600s">i</tspan><tspan class="ch" style="animation-delay:7.620s">n</tspan><tspan class="ch" style="animation-delay:7.640s">e</tspan><tspan class="ch" style="animation-delay:7.660s">e</tspan><tspan class="ch" style="animation-delay:7.680s">r</tspan><tspan class="ch" style="animation-delay:7.700s">i</tspan><tspan class="ch" style="animation-delay:7.720s">n</tspan><tspan class="ch" style="animation-delay:7.740s">g</tspan><tspan class="ch" style="animation-delay:7.760s"> </tspan><tspan class="ch" style="animation-delay:7.780s">S</tspan><tspan class="ch" style="animation-delay:7.800s">t</tspan><tspan class="ch" style="animation-delay:7.820s">u</tspan><tspan class="ch" style="animation-delay:7.840s">d</tspan><tspan class="ch" style="animation-delay:7.860s">e</tspan><tspan class="ch" style="animation-delay:7.880s">n</tspan><tspan class="ch" style="animation-delay:7.900s">t</tspan><tspan class="ch" style="animation-delay:7.920s"> </tspan><tspan class="ch" style="animation-delay:7.940s">·</tspan><tspan class="ch" style="animation-delay:7.960s"> </tspan><tspan class="ch" style="animation-delay:7.980s">S</tspan><tspan class="ch" style="animation-delay:8.000s">o</tspan><tspan class="ch" style="animation-delay:8.020s">f</tspan><tspan class="ch" style="animation-delay:8.040s">t</tspan><tspan class="ch" style="animation-delay:8.060s">w</tspan><tspan class="ch" style="animation-delay:8.080s">a</tspan><tspan class="ch" style="animation-delay:8.100s">r</tspan><tspan class="ch" style="animation-delay:8.120s">e</tspan><tspan class="ch" style="animation-delay:8.140s"> </tspan><tspan class="ch" style="animation-delay:8.160s">D</tspan><tspan class="ch" style="animation-delay:8.180s">e</tspan><tspan class="ch" style="animation-delay:8.200s">v</tspan><tspan class="ch" style="animation-delay:8.220s">e</tspan><tspan class="ch" style="animation-delay:8.240s">l</tspan><tspan class="ch" style="animation-delay:8.260s">o</tspan><tspan class="ch" style="animation-delay:8.280s">p</tspan><tspan class="ch" style="animation-delay:8.300s">e</tspan><tspan class="ch" style="animation-delay:8.320s">r</tspan><tspan class="ch" style="animation-delay:8.340s"> </tspan><tspan class="ch" style="animation-delay:8.360s">·</tspan><tspan class="ch" style="animation-delay:8.380s"> </tspan><tspan class="ch" style="animation-delay:8.400s">C</tspan><tspan class="ch" style="animation-delay:8.420s">y</tspan><tspan class="ch" style="animation-delay:8.440s">b</tspan><tspan class="ch" style="animation-delay:8.460s">e</tspan><tspan class="ch" style="animation-delay:8.480s">r</tspan><tspan class="ch" style="animation-delay:8.500s">s</tspan><tspan class="ch" style="animation-delay:8.520s">e</tspan><tspan class="ch" style="animation-delay:8.540s">c</tspan><tspan class="ch" style="animation-delay:8.560s">u</tspan><tspan class="ch" style="animation-delay:8.580s">r</tspan><tspan class="ch" style="animation-delay:8.600s">i</tspan><tspan class="ch" style="animation-delay:8.620s">t</tspan><tspan class="ch" style="animation-delay:8.640s">y</tspan><tspan class="ch" style="animation-delay:8.660s"> </tspan><tspan class="ch" style="animation-delay:8.680s">E</tspan><tspan class="ch" style="animation-delay:8.700s">x</tspan><tspan class="ch" style="animation-delay:8.720s">p</tspan><tspan class="ch" style="animation-delay:8.740s">l</tspan><tspan class="ch" style="animation-delay:8.760s">o</tspan><tspan class="ch" style="animation-delay:8.780s">r</tspan><tspan class="ch" style="animation-delay:8.800s">e</tspan><tspan class="ch" style="animation-delay:8.820s">r</tspan></text><rect class="curMove2" x="76" y="239" width="2.5" height="17" rx="1" fill="#00d4ff"/>
   </g>
 
   <g class="t5">
@@ -170,8 +176,8 @@
 
   <!-- System Footer Readout inside window -->
   <g class="t6">
-    <text class="mono" x="76" y="346" font-size="10.2" letter-spacing="2.5" fill="#5e75ad">CLASS: <tspan fill="#00d4ff">FULL-STACK / CYBERSEC</tspan></text>
-    <text class="mono" x="390" y="346" font-size="10.2" letter-spacing="2.5" fill="#5e75ad">QUEST: <tspan fill="#9d4edd">SHIP &amp; SECURE</tspan></text>
+    <text class="mono" x="76" y="334" font-size="10.2" letter-spacing="2.5" fill="#5e75ad">CLASS: <tspan fill="#00d4ff">FULL-STACK / CYBERSEC</tspan></text>
+    <text class="mono" x="390" y="334" font-size="10.2" letter-spacing="2.5" fill="#5e75ad">QUEST: <tspan fill="#9d4edd">SHIP &amp; SECURE</tspan></text>
   </g>
 
   <!-- Sweeping Mana Scanner -->
