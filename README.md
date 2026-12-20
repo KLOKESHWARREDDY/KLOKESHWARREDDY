@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/banner.svg" width="100%" alt="Karukonda Lokeshwar Reddy · Cybersecurity · Software Development" />
+<img src="https://raw.githubusercontent.com/KLOKESHWARREDDY/KLOKESHWARREDDY/main/assets/banner.svg?v=2" width="100%" alt="Karukonda Lokeshwar Reddy · Cybersecurity · Software Development" />
 
 <!-- ✏️ Typing intro: edit lines= (use + for spaces, ; between lines) -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=3EF0C8&center=true&vCenter=true&width=850&lines=Building+Real-World+Software+Instead+of+Watching+Tutorials;Python+%7C+Java+%7C+Node.js+%7C+MongoDB;Learning+Ethical+Hacking+%26+Cybersecurity;Exploring+AI%2FML+%26+Generative+AI;Debugging+is+half+the+fun" alt="Typing intro" />
