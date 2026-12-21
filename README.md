@@ -10,7 +10,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=KLOKESHWARREDDY&color=00d4ff&style=flat-square&labelColor=02030a&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/KLOKESHWARREDDY?style=flat-square&color=9d4edd&labelColor=02030a" alt="GitHub followers" />
-<a href="https://eventsphere.embarko.app/"><img src="https://img.shields.io/badge/FLAGSHIP_LIVE-EventSphere-00d4ff?style=flat-square&labelColor=02030a&logo=googlechrome&logoColor=02030a" alt="EventSphere Live" /></a>
+<a href="(https://event-sphere-zeta-two.vercel.app/)"><img src="https://img.shields.io/badge/FLAGSHIP_LIVE-EventSphere-00d4ff?style=flat-square&labelColor=02030a&logo=googlechrome&logoColor=02030a" alt="EventSphere Live" /></a>
 <img src="https://img.shields.io/badge/CLASS-OPEN_TO_INTERNSHIPS-ff2a6d?style=flat-square&labelColor=02030a" alt="Open to internships" />
 
 </div>
